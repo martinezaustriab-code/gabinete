@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Esta etiqueta es clave para que el celular no haga zoom automático ni desborde -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Gabinetes a la Medida | Diseño y Carpintería</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO RESPONSIVO -->
+    <!-- ENCABEZADO RESPONSIVO CON TU LOGOTIPO -->
+    <header>
+        <div class="contenedor nav-contenedor">
+            <a href="#inicio" class="logo">
+                <img src="img/logo.jpg" alt="Custom Cabinets">
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="navMenu">
+                <a href="#inicio" onclick="cerrarMenu()">Inicio</a>
+                <a href="#nosotros" onclick="cerrarMenu()">Quiénes Somos</a>
+                <a href="#galeria" onclick="cerrarMenu()">Galería</a>
+                <a href="#contacto" onclick="cerrarMenu()">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BANNER PRINCIPAL -->
+    <section id="inicio" class="banner">
+        <div class="banner-contenido">
+            <span class="etiqueta-superior">Diseño y Fabricación</span>
+            <h2>Gabinetes a la medida para tu hogar o negocio</h2>
+            <p>Acabados modernos, materiales resistentes a la humedad e instalación profesional.</p>
+            <div class="banner-botones">
+                <a href="https://wa.me/5210000000000?text=Hola,%20me%20interesa%20cotizar%20unos%20gabinetes" target="_blank" class="btn-principal">
+                    <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                </a>
+                <a href="#galeria" class="btn-secundario">Ver Trabajos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="nosotros" class="seccion">
+        <div class="contenedor nosotros-grid">
+            <div class="nosotros-img">
+                <img src="img/taller.jpg" alt="Taller de gabinetes" alt="Taller de gabinetes">
+            </div>
+            <div class="nosotros-texto">
+                <h2>Quiénes Somos</h2>
+                <p>Somos un taller especializado en la fabricación e instalación de gabinetes personalizados. Combinamos carpintería tradicional con diseños contemporáneos para aprovechar cada centímetro de tus espacios.</p>
+                <p>Trabajamos con melamina de alta resistencia, madera sólida y herrajes de cierre suave.</p>
+                <ul class="ventajas">
+                    <li><i class="fas fa-check-circle"></i> Diseño personalizado y toma de medidas</li>
+                    <li><i class="fas fa-check-circle"></i> Materiales resistentes a la humedad</li>
+                    <li><i class="fas fa-check-circle"></i> Instalación limpia y puntual</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE TRABAJOS -->
+    <section id="galeria" class="seccion fondo-gris">
+        <div class="contenedor">
+            <h2 class="titulo-centro">Nuestros Trabajos</h2>
+            <p class="subtitulo-centro">Toca cualquier foto para verla en pantalla completa</p>
+            
+            <div class="galeria-grid">
+                <div class="galeria-item" onclick="abrirModal(this)">
+                    <img src="img/cocina-minimalista.jpg" alt="Cocina Integral Minimalista">
+                    <div class="pie-foto">Cocina Integral Minimalista</div>
+                </div>
+                <div class="galeria-item" onclick="abrirModal(this)">
+                    <img src="img/madera-natural.jpg" alt="Gabinetes en Madera Natural">
+                    <div class="pie-foto">Gabinetes en Madera Natural</div>
+                </div>
+                <div class="galeria-item" onclick="abrirModal(this)">
+                    <img src="img/gabinete-bano.jpg" alt="Gabinete Flotante para Baño">
+                    <div class="pie-foto">Gabinete Flotante para Baño</div>
+                </div>
+                <div class="galeria-item" onclick="abrirModal(this)">
+                    <img src="img/isla-alacenas.jpg" alt="Isla y Alacenas a la Medida">
+                    <div class="pie-foto">Isla y Alacenas a la Medida</div>
+                </div>
+                <div class="galeria-item" onclick="abrirModal(this)">
+                    <img src="img/closets.jpg" alt="Organizadores y Clósets">
+                    <div class="pie-foto">Organizadores y Clósets</div>
+                </div>
+                <div class="galeria-item" onclick="abrirModal(this)">
+                    <img src="img/blanco-brillo.jpg" alt="Acabado Blanco Alto Brillo">
+                    <div class="pie-foto">Acabado Blanco Alto Brillo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA Y REDES SOCIALES -->
+    <footer id="contacto">
+        <div class="contenedor footer-contenido">
+            <h3>¿Listo para renovar tu espacio?</h3>
+            <p>Escríbenos o síguenos en nuestras redes sociales</p>
+            
+            <div class="redes-sociales">
+                <a href="https://wa.me/5210000000000" target="_blank" class="red-icono whatsapp" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" class="red-icono facebook" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="red-icono instagram" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://tiktok.com" target="_blank" class="red-icono tiktok" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+            <p class="copyright">&copy; 2026 Gabinetes Pro. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/5210000000000?text=Hola,%20quisiera%20más%20información%20sobre%20sus%20gabinetes" class="whatsapp-flotante" target="_blank" aria-label="Chatea por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- MODAL PARA AMPLIAR FOTOS EN CELULAR Y PC -->
+    <div id="miModal" class="modal" onclick="cerrarModal()">
+        <span class="cerrar">&times;</span>
+        <img class="modal-contenido" id="imgAmpliada">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
